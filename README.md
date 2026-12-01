@@ -13,7 +13,7 @@
 
 ### 🧑‍💻 About Me
 
-I'm a 23-year-old **Computer Science & Multimedia graduate**, currently pursuing a **Master's degree (MSc) in Cybersecurity**. I enjoy building hands-on projects, exploring hardware, and developing solutions that blend creativity with offensive and defensive security.
+I'm a 24-year-old **Computer Science & Multimedia graduate**, currently pursuing a **Master's degree (MSc) in Cybersecurity**. I enjoy building hands-on projects, exploring hardware, and developing solutions that blend creativity with offensive and defensive security.
 
 * 🎓 **Education:** BSc in Computer Science & Multimedia | MSc Student in Cybersecurity
 * 🛡️ **Current Focus:** Network Security, Pentesting, Wireless Auditing, and Hardware Hacking
