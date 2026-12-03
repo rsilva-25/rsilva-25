@@ -41,6 +41,7 @@ I'm a 24-year-old **Computer Science & Multimedia graduate**, currently pursuing
 ![ESP32](https://img.shields.io/badge/Esp23-black)
 ![Bluetooth & RF](https://img.shields.io/badge/Bluetooth%20&%20RF-blue)
 ![Git](https://img.shields.io/badge/Git-orange)
+![Oled & Lcd](https://img.shields.io/badge/Oled%20&%20Lcd-red)
 
 ---
 
