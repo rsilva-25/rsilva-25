@@ -51,7 +51,7 @@ I'm a 24-year-old **Computer Science & Multimedia graduate**, currently pursuing
 | :--- | :--- | :--- |
 | 🌒 **[MoonPhase](https://github.com/rsilva-25/moonphase)** | Portable cybersecurity auditing device (Offensive, Defensive & Educational) featuring an OLED screen, Fake AP, Wi-Fi handshake capture, IR replay, and 2.4 GHz interference. | `Raspberry Pi` `Python` `Bash` `NRF24L01` `Aircrack-ng` |
 | 🧌 **[GoblinScan](https://github.com/rsilva-25/GoblinScan)** | Lightweight Python toolkit with an interactive menu for fast network and web directory reconnaissance. | `Python` `Nmap` `Gobuster` |
-| 🏛️ **ProjectArthemis** | ProjectArtemis is a modern, lightweight home security and network reconnaissance dashboard built in Python. | `In Development` |
+| 🏛️ **[ProjectArtemis](https://github.com/rsilva-25/ProjectArtemis)** | A hybrid network reconnaissance and IP camera security auditing dashboard built with Go, Python, and LibVLC for fast device discovery, vulnerability auditing, and low-latency RTSP/HTTP monitoring. | `In Development` |
 | 🧩 **Audit Scripts** | Collection of custom scripts for automating security testing and network auditing. | `Python` `Shell Script` |
 
 ---
